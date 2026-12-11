@@ -4,6 +4,7 @@ import './motion-polish.css';
 import './continuity.css';
 import './spacing.css';
 import './thread-intro.css';
+import './team.css';
 import 'lenis/dist/lenis.css';
 import SiteHeader from './components/SiteHeader';
 import SiteFooter from './components/SiteFooter';

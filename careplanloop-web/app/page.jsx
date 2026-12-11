@@ -8,6 +8,8 @@ import ModuleWorkbench from './components/visuals/ModuleWorkbench';
 import { TwoLanes, SystemMap } from './components/visuals/StoryIllustrations';
 import { solutions } from './data/solutions';
 
+import { Team } from './components/Team';
+
 export default function HomePage() {
   return (
     <main id="main-content" className="home-atlas">
@@ -87,6 +89,7 @@ export default function HomePage() {
 
       <section className="chapter chapter-paper faq-chapter"><div className="wrap content-grid"><ChapterIndex number="10" label="Clear boundaries" /><div className="content-body" data-reveal><p className="eyebrow eyebrow-ink"><span className="eyebrow-line" />What this concept does—and does not do</p><h2 className="section-title">The handoff is operational. Clinical judgment stays human.</h2><p className="section-copy">CCM and RPM are distinct services. A device reading, automated touch, staff action, clinician review, and billing decision are not interchangeable events. The organization must verify qualified services, permissions, requirements, and staffing.</p><Faq /><p className="sources-inline">Source reading: <a href="https://www.cms.gov/files/document/chroniccaremanagement.pdf" target="_blank" rel="noreferrer">CMS Chronic Care Management Services booklet</a> · <a href="https://www.cms.gov/medicare/coverage/telehealth/remote-patient-monitoring" target="_blank" rel="noreferrer">CMS Remote Patient Monitoring overview</a>.</p></div></div></section>
 
+      <Team />
       <section className="story-band"><div className="wrap story-band-inner"><h2>Where does your handoff lose its owner?</h2><p>Bring the current workflow, the clinical reviewer, and the billing owner to a scoped discovery conversation.</p><Link className="button button-light" href="/request-pilot">Start a workflow conversation <Icon name="arrow-up-right" /></Link></div></section>
     </main>
   );

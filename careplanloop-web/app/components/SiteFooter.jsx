@@ -9,12 +9,12 @@ export default function SiteFooter() {
           <Link href="/"><img src="/assets/careplanloop-logo-light.svg" alt="CarePlanLoop" /></Link>
           <p>Keep chronic-care work visible without mistaking automated touches for billable care.</p>
           <span className="footer-stage">Research-stage concept · No live product</span>
-          <address className="company-address">No. 47 Hoang Van Thu, Pleiku<br />Pleiku, Gia Lai<br />Vietnam</address>
+          <address className="company-address">1700 Lincoln St, 80203 Denver, USA (correspondence)</address>
         </div>
         <div className="footer-links">
           <div><b>Explore</b><Link href="/platform">Platform</Link><Link href="/modules">Proposed modules</Link><Link href="/demo">Synthetic demo</Link><Link href="/pricing">Pricing hypothesis</Link></div>
           <div><b>For teams</b><Link href="/solutions">Solutions</Link><Link href="/validation">Validation plan</Link><Link href="/trust">Trust & boundaries</Link><Link href="/request-pilot">Request a scoped pilot</Link></div>
-          <div><b>Company</b><Link href="/about">About the concept</Link><Link href="/contact">Contact</Link><Link href="/sign-in">Sign in</Link><span className="footer-note">Social profiles will appear after they are verified.</span></div>
+          <div><b>Company</b><Link href="/about">About the concept</Link><Link href="/team/">Team</Link><Link href="/contact">Contact</Link><Link href="/sign-in">Sign in</Link><span className="footer-note">Social profiles will appear after they are verified.</span></div>
         </div>
       </div>
       <div className="wrap footer-bottom">
