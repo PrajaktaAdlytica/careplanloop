@@ -2,7 +2,7 @@ import { Team } from '../components/Team';
 
 export const metadata = {
   title: 'Team',
-  description: 'Fictional profiles for the CarePlanLoop research-stage concept.',
+  description: 'Meet the CarePlanLoop team.',
 };
 
 export default function TeamPage() {
